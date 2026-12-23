@@ -4,7 +4,7 @@
 
 Passive attack-surface auditor and Shodan InternetDB reconnaissance workstation that reports open ports, CPE software stacks, hostnames, and confirmed CVEs without active probing.
 
-[![Dossier](https://img.shields.io/badge/Dossier-Zoth_Studio_v2-D4AF37?style=flat-square)](https://zoth.nullai.tech/tools/shodan-surface-sentinel)
+[![Dossier](https://img.shields.io/badge/Dossier-Zoth_Studio_v2-D4AF37?style=flat-square)](https://zoth.tech/tools/shodan-surface-sentinel)
 [![Daemon](https://img.shields.io/badge/Daemon-127.0.0.1%3A8130-38BDF8?style=flat-square)](http://127.0.0.1:8130)
 [![Python](https://img.shields.io/badge/Python-3.10%2B_stdlib-3776AB?style=flat-square)](server.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=flat-square)](LICENSE)
@@ -17,12 +17,12 @@ Passive attack-surface auditor and Shodan InternetDB reconnaissance workstation 
 | :--- | :--- | :--- | :--- |
 | `127.0.0.1:8130` | Python 3.10+ standard library only (`http.server`, `socket`, `urllib`) | `3.5.0` | [MIT](LICENSE) |
 
-Tool ID `shodan-surface-sentinel` · Category `Security & Enclave` · Dossier `https://zoth.nullai.tech/tools/shodan-surface-sentinel` · Local Studio route `http://127.0.0.1:3000/tools/shodan-surface-sentinel`
+Tool ID `shodan-surface-sentinel` · Category `Security & Enclave` · Dossier `https://zoth.tech/tools/shodan-surface-sentinel` · Local Studio route `http://127.0.0.1:3000/tools/shodan-surface-sentinel`
 
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/shodan-surface-sentinel.git
+git clone https://github.com/NullAITech/shodan-surface-sentinel.git
 cd shodan-surface-sentinel
 
 # Start the loopback daemon (default 127.0.0.1:8130)
@@ -113,4 +113,4 @@ Free and open-source under the [MIT License](LICENSE).
 
 - Optional support: [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana Tip Address**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
-- Engineered by **Neal Frazier Tech (`@1nc0gn30`) • NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • [GitHub Repository](https://github.com/1nc0gn30/shodan-surface-sentinel)
+- Engineered by **Neal Frazier Tech (`@1nc0gn30`) • NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • [GitHub Repository](https://github.com/NullAITech/shodan-surface-sentinel)
